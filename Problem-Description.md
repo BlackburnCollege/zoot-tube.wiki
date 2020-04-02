@@ -7,4 +7,4 @@
 * COPPA setting is set to Not made (specifically) for kids (c)
 * Video Location: Blackburn College (c)
 
-Some of the above properties are derivable and some are configurable indicated by a (d) (c) or both (d/c). Therefore, a user should be able to make preset Upload Profiles and apply one to specific video uploading instances. The program should make an attempt to figure out which profile should be applied to the given video upload and provide it as a default/suggestion. Exactly how profiles are smartly matched to video uploads should be configurable in the upload profile itself. 
+Some of the above properties are derivable and some are configurable indicated by a (d) (c) or both (d/c). Therefore, a user should be able to make preset [[Upload Profile]]s and apply one to specific video uploading instances. The program should make an attempt to figure out which profile should be applied to the given video upload and provide it as a default/suggestion. Exactly how profiles are smartly matched to video uploads should be configurable in the upload profile itself. 
