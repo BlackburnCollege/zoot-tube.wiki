@@ -21,6 +21,7 @@ boolean messageSucceeded = socket.sendMessage("message here");
 boolean messageSucceeded2 = s.sendMessage("{\"key\": \"string value\", \"key2\" : true, \"key3\" : 3.159265}");
 ```
 ### Cleanup
+This should only be performed when program is finished. The socket should remain open as long as the UI is open.
 ```
 socket.shutdown();
 ```
