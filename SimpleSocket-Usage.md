@@ -20,6 +20,10 @@ boolean messageSucceeded = socket.sendMessage("message here");
 //if JSON is desired, string must be already jsonified
 boolean messageSucceeded2 = s.sendMessage("{\"key\": \"string value\", \"key2\" : true, \"key3\" : 3.159265}");
 ```
+### Cleanup
+```
+socket.shutdown();
+```
 ## JavaScript Side
 ### Establish Connection & Setting Message Handler(s)
 Note that the connection (creating a new WebSocket) will fail if no one is listening (Java Side SimpleSocket hasn't been create yet or is set to different port).
